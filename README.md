@@ -40,6 +40,7 @@ The player information website for the NuciCraft Minecraft server.
   - [Directories](#directories)
 - [Architecture](#architecture)
 - [Deployment](#deployment)
+- [Documentation](#documentation)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [Code of Conduct](#code-of-conduct)
@@ -306,11 +307,28 @@ The repository hosts the ASP.NET Core project, its architecture, unit, and integ
 
 NuciCraft Info Website is an ASP.NET Core Blazor application that server-renders the pages and proxies the NuciCraft API through a cached minimal API endpoint.
 
-See the [ARCHITECTURE.md](./ARCHITECTURE.md) for the system context, principal components, runtime flows, ownership boundaries, dependencies, constraints, and extension points.
+See the [ARCHITECTURE.md](./ARCHITECTURE.md) for the system context, principal components, runtime processes, ownership boundaries, dependencies, constraints, and extension points.
 
 ## 🚢 Deployment
 
 The release built by the [GitHub Release](https://github.com/hmlendea/nucicraft-info/blob/master/.github/workflows/github-release.yml) workflow contains self-contained archives for `linux-arm`, `linux-arm64`, `linux-x64`, `osx-arm64`, `osx-x64`, `win-arm64`, and `win-x64`. Deploy the published output of the matching archive on a host that runs the ASP.NET Core application and terminates TLS, because the application redirects HTTP requests to HTTPS and, outside the development environment, emits HTTP Strict Transport Security headers. Supply `NuciCraftApi:ApiKey` through the environment of that host.
+
+## 📚 Documentation
+
+The `docs/` directory holds a detailed knowledge base covering the architecture, behaviour, components, execution flows, configuration, and operations of the application.
+
+| Resource | Description |
+|----------|-------------|
+| [Documentation index](./docs/INDEX.md) | Master index and navigation for the complete knowledge base. |
+| [Repository overview](./docs/repository-overview.md) | Purpose, scope, entry points, and the shape of the running system. |
+| [Quick start](./docs/quick-start.md) | Clone, configure, build, run, and manually verify the site. |
+| [Architecture](./docs/architecture.md) | Layered decomposition, boundaries, and the reasoning behind them. |
+| [API reference](./docs/api-reference/INDEX.md) | The proxied server-information endpoint and its policies. |
+| [Configuration](./docs/configuration.md) | Settings, sources, precedence, reload behaviour, and secret handling. |
+| [Flows: player count retrieval](./docs/flows/player-count-retrieval.md) | The end-to-end flow from the browser script to the NuciCraft API. |
+| [Testing](./docs/testing.md) | The architecture, unit, and integration test strategy. |
+| [Change guide](./docs/change-guide.md) | How to modify common areas safely under the enforced conventions. |
+| [Troubleshooting](./docs/troubleshooting.md) | Recurring problems and their resolutions. |
 
 ## 🩺 Troubleshooting
 
