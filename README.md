@@ -247,7 +247,7 @@ dotnet publish NuciCraftInfo/NuciCraftInfo.csproj --configuration Release --runt
 | Package | Version | Scope | Purpose |
 |---------|---------|-------|---------|
 | `NuciAPI.Client` | 1.2.4 | Runtime | Supplies the request/response contracts and the `INuciApiClient` used to call the NuciCraft API, including the required metadata headers. |
-| `NuciWeb.HTTP` | 1.7.3 | Runtime | Provides the HTTP client factory used to query the NuciCraft API. |
+| `NuciWeb.HTTP` | 2.0.2 | Runtime | Provides the HTTP client factory used to query the NuciCraft API. |
 | `Bootstrap` | 4.6.0 | Runtime (front end) | Layout, components, and utility styles. |
 | `Start Bootstrap Freelancer` | — | Runtime (front end) | Base theme of the presentation layout. |
 | `Font Awesome` | 6.4.0 | Runtime (front end) | Iconography. |
@@ -256,13 +256,13 @@ dotnet publish NuciCraftInfo/NuciCraftInfo.csproj --configuration Release --runt
 | `Animate.css` | 4.1.1 | Runtime (front end) | Entry animations. |
 | `WOW.js` | 1.1.2 | Runtime (front end) | Reveals animated elements while scrolling. |
 | `bunit` | 2.15.2 | Development | Renders the Razor components in the unit tests. |
-| `coverlet.collector` | 10.1.0 | Development | Coverage collection during test execution. |
-| `Microsoft.AspNetCore.Mvc.Testing` | 10.0.14 | Development | Hosts the application for the integration tests. |
-| `Microsoft.CodeAnalysis.CSharp` | 5.12.0 | Development | Parses the sources so the architecture tests can assert the source conventions. |
-| `Microsoft.NET.Test.Sdk` | 18.11.0 | Development | Test runner infrastructure of the unit and integration projects; the architecture tests use 18.12.0. |
+| `coverlet.collector` | 10.1.1 | Development | Coverage collection during test execution. |
+| `Microsoft.AspNetCore.Mvc.Testing` | 10.0.16 | Development | Hosts the application for the integration tests. |
+| `Microsoft.CodeAnalysis.CSharp` | 5.13.0 | Development | Parses the sources so the architecture tests can assert the source conventions. |
+| `Microsoft.NET.Test.Sdk` | 18.13.0 | Development | Test runner infrastructure used by every test project. |
 | `NUnit` | 5.0.0 | Development | Unit testing framework. |
-| `NUnit.Analyzers` | 4.15.0 | Development | NUnit assertion and API analysers. |
-| `NUnit3TestAdapter` | 6.3.1 | Development | VS Test Platform adapter. |
+| `NUnit.Analyzers` | 4.16.0 | Development | NUnit assertion and API analysers. |
+| `NUnit3TestAdapter` | 6.4.0 | Development | VS Test Platform adapter. |
 | `TngTech.ArchUnitNET.NUnit` | 0.13.5 | Development | Evaluates the architecture rules against the compiled production assembly. |
 
 ## ⚙️ GitHub Actions

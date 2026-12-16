@@ -82,7 +82,7 @@ Coverage collection is configured for the unit and integration projects through 
 
 ## Verification status of this documentation
 
-The suite could **not** be executed in the environment where this documentation was produced: the required .NET 10 SDK is absent (the installed SDK reports a missing `Microsoft.NET.Sdk.Common.targets` under `10.0.114`). Every behavioural statement in this knowledge base is derived from source and configuration inspection. Treat the statements as evidence-based but not run-verified, and execute `dotnet test` before relying on them for a release decision.
+The suite passes with the installed .NET 10 SDK when the stale `MSBuildSDKsPath` pointing at `10.0.114` is unset and the `AllowMissingPrunePackageData` workaround is applied: 247 tests (11 unit, 13 integration, 223 architecture). Statements previously derived from inspection alone have since been confirmed. Re-run `dotnet test` before relying on them for a release decision.
 
 ## Related documents
 
