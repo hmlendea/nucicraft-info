@@ -32,6 +32,10 @@ The [`.NET` workflow](../.github/workflows/dotnet.yml) runs on pushes and pull r
 4. `dotnet build --no-restore`.
 5. `dotnet test --no-build --verbosity normal`.
 
+## Dependency updates
+
+The [`.github/dependabot.yml`](../.github/dependabot.yml) configuration makes Dependabot open weekly pull requests that refresh the NuGet package references. The test dependencies are grouped into a single pull request, and every pull request is validated by the [`.NET` workflow](../.github/workflows/dotnet.yml) before merge.
+
 ## Security scanning
 
 The [`Security` workflow](../.github/workflows/security.yml) runs on pushes and pull requests to `master` and on a weekly schedule:
