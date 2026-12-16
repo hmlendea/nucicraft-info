@@ -10,6 +10,7 @@
 | `NuciCraftInfo.UnitTests/` | bUnit component tests. |
 | `NuciCraftInfo.IntegrationTests/` | In-memory host endpoint and startup tests. |
 | `.github/workflows/` | `dotnet.yml`, `github-release.yml`, and `security.yml`. |
+| `.github/dependabot.yml` | Dependabot configuration for the weekly grouped NuGet dependency updates. |
 | `.github/FUNDING.yml` | Funding configuration. |
 | `.vscode/` | `tasks.json` (build, publish, watch) and `launch.json`. |
 | `ARCHITECTURE.md`, `README.md`, `SECURITY.md`, `PRIVACY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `LICENSE` | Root documentation. |

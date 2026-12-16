@@ -73,6 +73,7 @@ The single outbound request targets a fixed resource (`Server`) at a configured 
 ## Supply chain
 
 - Two runtime packages (`NuciAPI.Client`, `NuciWeb.HTTP`), both from the same maintainer.
+- The [`.github/dependabot.yml`](../.github/dependabot.yml) configuration opens weekly grouped pull requests to keep the NuGet references current, each validated by the [`.NET` workflow](../.github/workflows/dotnet.yml).
 - The `security.yml` workflow restores dependencies, runs `dotnet list package --vulnerable --include-transitive`, and performs CodeQL analysis for C# on every push and pull request to `master`, plus a weekly schedule.
 - Browser assets load from third-party CDNs. Those CDNs are outside the repository's control; a compromised CDN would affect the presentation. The Bootstrap, Animate.css, jQuery, jQuery Easing, WOW.js, and Font Awesome URLs include pinned versions, which limits accidental drift, but no sub-resource-integrity hashes are declared, so a modified file at a pinned URL would execute. Pinning a version does not by itself guarantee integrity.
 

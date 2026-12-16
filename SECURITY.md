@@ -8,6 +8,7 @@ This policy defines how security vulnerabilities concerning the NuciCraft Info W
 - [Reporting a Vulnerability](#reporting-a-vulnerability)
 - [Scope](#scope)
 - [Disclosure Policy](#disclosure-policy)
+- [Dependency Updates](#dependency-updates)
 - [Automated Security Scanning](#automated-security-scanning)
 
 ## 🛡️ Supported Versions
@@ -47,6 +48,10 @@ This project follows coordinated disclosure:
 2. A remediation plan is prepared and validated.
 3. Public disclosure is published after a fix, mitigation, or agreed risk decision is available.
 4. Credit is attributed in accordance with reporter preference and project policy.
+
+## 📦 Dependency Updates
+
+[Dependabot](https://github.com/hmlendea/nucicraft-info/blob/master/.github/dependabot.yml) opens weekly pull requests to keep NuGet package references current. Each pull request is validated by the [`.NET`](https://github.com/hmlendea/nucicraft-info/actions/workflows/dotnet.yml) workflow before merge.
 
 ## 🔍 Automated Security Scanning
 

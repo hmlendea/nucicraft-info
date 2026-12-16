@@ -65,6 +65,7 @@ These are unpinned to a sub-resource-integrity hash and are fetched at runtime; 
 
 - Bump a package in the `.csproj` and rely on `dotnet list package --outdated` for the candidate version.
 - Re-run `dotnet test`; the architecture suite will fail if a package reintroduces a forbidden assembly reference or changes a documented contract.
+- The [`.github/dependabot.yml`](../.github/dependabot.yml) configuration opens weekly grouped pull requests for the NuGet references, each validated by the [`.NET` workflow](../.github/workflows/dotnet.yml).
 - The security workflow runs `dotnet list package --vulnerable --include-transitive` weekly and on every push, so a vulnerable transitive dependency surfaces without a manual audit.
 
 ## Related documents

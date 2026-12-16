@@ -1,0 +1,25 @@
+# Automated dependency updates via GitHub Dependabot.
+# Dependabot opens pull requests to keep NuGet package references current.
+# Consequential checks run through the existing `.NET` workflow on every PR.
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      test-dependencies:
+        patterns:
+          - "bunit"
+          - "coverlet.collector"
+          - "Microsoft.AspNetCore.Mvc.Testing"
+          - "Microsoft.CodeAnalysis.CSharp"
+          - "Microsoft.NET.Test.Sdk"
+          - "NUnit"
+          - "NUnit.Analyzers"
+          - "NUnit3TestAdapter"
+          - "TngTech.ArchUnitNET.NUnit"
+    commit-message:
+      prefix: "deps"
+      prefix-development: "deps"
