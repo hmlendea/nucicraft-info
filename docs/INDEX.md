@@ -91,4 +91,4 @@ NuciCraft Info Website is the public player-information site for the NuciCraft M
 | Last reviewed | 2026-12-16 |
 | Owner | Project maintainers (`hmlendea`) |
 | Coverage status | Complete for the production project, configuration, workflows, and all three test projects |
-| Verification basis | Source inspection; the automated suite could not be executed in the documenting environment (see [testing.md](./testing.md)) |
+| Verification basis | Source inspection confirmed by an executed `dotnet test` on 2026-12-16 (247 tests pass) |

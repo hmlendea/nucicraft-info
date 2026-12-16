@@ -51,7 +51,7 @@ The only server-side state is the in-memory output cache entry, which expires af
 | Web framework | ASP.NET Core with Razor Components (Blazor) server-side rendering and Minimal APIs |
 | Caching | ASP.NET Core Output Cache |
 | Upstream client | `NuciAPI.Client` 1.2.4 |
-| HTTP transport | `NuciWeb.HTTP` 1.7.3 |
+| HTTP transport | `NuciWeb.HTTP` 2.0.2 |
 | Test frameworks | NUnit 5, bUnit 2, ArchUnit.NET, `Microsoft.AspNetCore.Mvc.Testing` |
 | Front-end | Bootstrap 4.6, Start Bootstrap Freelancer, Font Awesome 6.4, jQuery, Animate.css, WOW.js, Google Fonts |
 

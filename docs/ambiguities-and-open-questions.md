@@ -16,11 +16,9 @@ Unresolved questions, gaps, and traps discovered while reconstructing the reposi
 
 **Consequence:** Misconfiguration is discoverable only by calling the endpoint and observing `503`. A future hardening could reject a value that still contains the placeholder delimiters.
 
-## 3. Divergent `Microsoft.NET.Test.Sdk` versions
+## 3. `Microsoft.NET.Test.Sdk` versions
 
-**Observation:** The unit and integration projects pin 18.11.0, the architecture project pins 18.12.0.
-
-**Open question:** Whether the divergence is intentional. No comment or commit evidence in the repository states a reason. A future bump should unify or document it.
+**Observation:** All test projects use version 18.13.0.
 
 ## 4. Cache behaviour for the empty and `503` responses
 
@@ -64,7 +62,7 @@ Unresolved questions, gaps, and traps discovered while reconstructing the reposi
 
 ## 11. Test verification status in this environment
 
-**Observation:** The documenting environment lacks a usable .NET 10 SDK, so the suite could not be executed. Every behavioural statement in this knowledge base derives from source inspection, not from an observed run. See [testing.md](./testing.md).
+**Observation:** The documenting environment initially lacked a usable .NET 10 SDK, so the suite could not be executed, and every behavioural statement derived from source inspection. With the stale `MSBuildSDKsPath` unset and the `AllowMissingPrunePackageData` workaround, the suite now passes: 247 tests. See [testing.md](./testing.md).
 
 ## Related documents
 

@@ -11,7 +11,7 @@
 
   <ItemGroup>
     <PackageReference Include="NuciAPI.Client" Version="1.2.4" />
-    <PackageReference Include="NuciWeb.HTTP" Version="1.7.3" />
+    <PackageReference Include="NuciWeb.HTTP" Version="2.0.2" />
   </ItemGroup>
 
 </Project>
